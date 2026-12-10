@@ -18,14 +18,10 @@ possibilité d'ajouter progressivement des fonctionnalités.
 **Laravel** est retenu pour le backend plutôt qu'un développement PHP sans
 framework ou un framework plus minimaliste.
 
-### Arguments comparatifs
-
-| Critère | Laravel | Conséquence pour le projet |
-| --- | --- | --- |
-| Organisation | Architecture MVC élégante séparant modèles, vues et contrôleurs | Les articles, profils, catégories et règles métier restent modulaires et maintenables. |
-| Sécurité | Protections natives contre les requêtes CSRF, l'affichage XSS et l'injection SQL, complétées par la validation et les middleware | L'espace d'administration et les actions de publication peuvent être protégés de manière cohérente. |
-| Évolution du schéma | Migrations déclaratives versionnées | Chaque évolution de la base est traçable, reproductible et partageable entre les environnements. |
-| Productivité | Artisan, injection de dépendances, validation et conventions intégrées | L'équipe livre plus rapidement dans le cadre des sprints sans réimplémenter les fonctions communes. |
+- **Organisation :** l'architecture MVC sépare les modèles, les vues et les contrôleurs. Les articles, profils, catégories et règles métier restent modulaires.
+- **Sécurité :** les protections contre CSRF, XSS et l'injection SQL, avec la validation et les middleware, protègent l'administration et les publications.
+- **Évolution du schéma :** les migrations versionnées rendent les changements traçables et reproductibles.
+- **Productivité :** Artisan, l'injection de dépendances et les conventions intégrées aident l'équipe à livrer chaque sprint.
 
 Laravel fournit aussi **Eloquent**, **Blade**, les middleware
 d'authentification et l'intégration avec PHPUnit/Pest. Ces composants couvrent
@@ -36,15 +32,11 @@ directement les besoins de gestion de contenus et de contrôle des accès.
 Le projet utilise **exclusivement MySQL** comme système de gestion de base de
 données relationnelle.
 
-### Arguments comparatifs
-
-| Critère | MySQL relationnel | Conséquence pour le projet |
-| --- | --- | --- |
-| Modélisation | Modélisation relationnelle rigoureuse | Les utilisateurs, articles, catégories, profils et statuts sont représentés par des relations explicites. |
-| Cohérence | Intégrité référentielle avec clés étrangères, contraintes et transactions | Les associations entre un article, son auteur et ses catégories restent valides. |
-| Fiabilité | Garanties ACID pour les moteurs transactionnels adaptés | Les opérations sensibles de création ou de publication ne laissent pas de données partiellement enregistrées. |
-| Intégration PHP | Compatibilité PDO et intégration directe avec Eloquent | Laravel accède à MySQL par une couche standard et exploitable par l'équipe. |
-| Écosystème | Solution industrielle largement documentée | Le déploiement, la maintenance et la montée en compétence sont facilités. |
+- **Modélisation :** les relations représentent clairement les utilisateurs, articles, catégories, profils et statuts.
+- **Cohérence :** les clés étrangères, contraintes et transactions protègent les liens entre un article, son auteur et ses catégories.
+- **Fiabilité :** les transactions adaptées évitent les enregistrements incomplets lors d'une publication.
+- **Intégration PHP :** PDO et Eloquent permettent à Laravel d'accéder à MySQL avec des outils connus.
+- **Écosystème :** la documentation et l'usage répandu facilitent le déploiement et la maintenance.
 
 Une base relationnelle unique est préférable ici à une approche NoSQL ou
 polyglotte, car les relations et les règles d'intégrité sont centrales dans le
@@ -56,15 +48,11 @@ domaine. Les recherches, filtres par catégorie et listes paginées pourront
 La présentation combine **Tailwind CSS** et **Preline UI**, intégrés aux vues
 Blade.
 
-### Arguments comparatifs
-
-| Critère | Tailwind CSS / Preline UI | Conséquence pour le projet |
-| --- | --- | --- |
-| Approche de style | Approche utilitaire moderne avec des classes composables | Les pages restent cohérentes et les styles spécifiques sont limités. |
-| Responsive design | Variantes Tailwind par breakpoint | Les articles, profils et écrans d'administration s'adaptent aux tailles d'écran. |
-| Productivité | Classes prêtes à l'emploi et composants pré-conçus | L'équipe gagne du temps sur la réalisation des interfaces courantes. |
-| Accessibilité | Composants Preline UI conçus avec des comportements et structures accessibles | Les menus, formulaires, alertes et modales disposent d'une base ergonomique réutilisable. |
-| Intégration | Fonctionnement naturel avec Blade sans imposer une SPA | Le HTML rendu côté serveur reste simple à maintenir et à tester. |
+- **Style :** les classes composables de Tailwind CSS gardent les pages cohérentes et limitent les styles spécifiques.
+- **Adaptation aux écrans :** les variantes responsive adaptent les articles, profils et écrans d'administration.
+- **Productivité :** les classes et composants préconçus accélèrent la création des interfaces courantes.
+- **Accessibilité :** Preline UI fournit une base réutilisable pour les menus, formulaires, alertes et modales.
+- **Intégration :** Blade rend les pages côté serveur sans imposer une SPA.
 
 Tailwind CSS prend en charge la composition visuelle et le responsive design.
 Preline UI apporte des composants tels que les menus, formulaires, alertes,
@@ -76,32 +64,58 @@ projet plutôt que développés intégralement à chaque écran.
 **Alpine.js** est retenu pour les interactions côté client qui ne justifient
 pas l'adoption d'un framework SPA.
 
-### Arguments comparatifs
-
-| Critère | Alpine.js | Conséquence pour le projet |
-| --- | --- | --- |
-| Syntaxe | Interactions déclaratives directement dans le HTML | Les comportements sont lisibles dans les vues et proches des éléments concernés. |
-| Légèreté | Bibliothèque ciblée pour les interactions courantes | Le navigateur ne reçoit pas la complexité d'un état global ou d'une SPA. |
-| Intégration | Fonctionnement harmonieux avec Blade et Preline UI | Les menus, modales, filtres et confirmations complètent le rendu serveur. |
-| Outillage | Compilation et configuration limitées | Le démarrage et la maintenance sont plus simples pour l'équipe. |
+- **Syntaxe :** les interactions déclaratives dans le HTML restent proches des éléments concernés.
+- **Légèreté :** la bibliothèque couvre les interactions courantes sans la complexité d'une SPA.
+- **Intégration :** Alpine.js complète les vues Blade et les composants Preline UI.
+- **Outillage :** une configuration limitée simplifie le démarrage et la maintenance.
 
 Alpine.js peut gérer l'ouverture d'un menu, l'affichage d'une modale, un
 filtre d'interface ou la confirmation d'une action. Laravel reste responsable
 des données, des règles métier, de la sécurité et de la persistance.
 
-## 5. Qualité & Tests Automatisés (TDD)
+## 5. Sécurité & Contrôle d'Accès (Spatie Laravel-Permission, Policies et Sanctum)
+
+Le projet combine **Spatie Laravel-Permission**, les **Policies Laravel** et
+**Laravel Sanctum**. Chaque composant a une responsabilité distincte.
+
+- **Spatie Laravel-Permission** (`spatie/laravel-permission`) gère les rôles
+  et permissions, comme administrateur, rédacteur ou lecteur. Il évite de coder
+  ces listes de rôles à plusieurs endroits.
+- **Les Policies Laravel** vérifient si un utilisateur peut effectuer une
+  action sur une ressource précise. Elles peuvent, par exemple, limiter la
+  modification d'un article à son auteur ou à un administrateur.
+- **Laravel Sanctum** gère l'authentification des API par jetons et peut aussi
+  sécuriser une SPA first-party. Il complète les vérifications d'accès ; il ne
+  remplace ni les rôles ni les Policies.
+- Cette séparation rend les règles plus lisibles et facilite leur test. Les
+  autorisations restent contrôlées côté serveur.
+
+## 6. Applications Mobiles (NativePHP ou Kotlin pour Android)
+
+Une application mobile pourra compléter le site web si le projet en a besoin.
+**NativePHP** et **Kotlin pour Android** sont deux options, selon la cible et
+le niveau d'intégration mobile souhaité.
+
+- **NativePHP** permet de créer une application mobile avec l'écosystème PHP
+  et Laravel. La réutilisation des compétences et d'une partie de la logique
+  Laravel peut accélérer le développement.
+- **Kotlin** est le choix natif pour une application Android. Il donne un
+  accès direct aux outils et fonctions de la plateforme Android, avec une
+  expérience adaptée à cet environnement.
+- Ces options sont des voies de développement distinctes. Le choix dépendra
+  des besoins mobiles ; elles ne sont pas nécessaires au site web actuel.
+
+## 7. Qualité & Tests Automatisés (TDD)
 
 Le projet applique une démarche **TDD (Test-Driven Development)** afin de
 sécuriser chaque incrément de sprint.
 
-### Arguments comparatifs
+### Arguments de choix
 
-| Critère | TDD et tests Laravel | Conséquence pour le projet |
-| --- | --- | --- |
-| Détection | Le test précède l'implémentation | Les erreurs sont détectées tôt, avant l'intégration d'une fonctionnalité. |
-| Couverture | Tests unitaires et fonctionnels | Les règles isolées et les parcours HTTP complets sont vérifiés. |
-| Régression | Suite automatisée relancée à chaque évolution | Les changements de publication, d'autorisation ou de recherche sont sécurisés. |
-| Livraison | Validation répétable à chaque sprint | L'équipe dispose d'un signal objectif avant la revue ou la livraison. |
+- **Détection :** le test précède l'implémentation. Les erreurs sont repérées tôt.
+- **Couverture :** les tests unitaires et fonctionnels vérifient les règles et les parcours HTTP.
+- **Régression :** la suite automatisée vérifie les changements de publication, d'autorisation et de recherche.
+- **Livraison :** les tests donnent un résultat vérifiable avant chaque revue ou livraison.
 
 Le cycle appliqué est :
 
@@ -132,20 +146,18 @@ php artisan test --filter Publication
 Les tests automatisés sont complétés par une recette manuelle des parcours
 principaux et une revue du code.
 
-## 6. Environnement de Développement
+## 8. Environnement de Développement
 
 L'environnement cible est **Windows** avec un terminal **PowerShell**. Il
 réunit les outils nécessaires au développement, à l'exécution, aux tests et au
 versionnement du projet.
 
-| Outil | Rôle | Justification |
-| --- | --- | --- |
-| Windows | Système d'exploitation de l'équipe | Fournit l'environnement de travail retenu pour le projet et ses outils. |
-| PowerShell | Terminal et automatisation | Permet d'exécuter les commandes Laravel, PHP, Node.js, Git et les scripts de projet dans un environnement reproductible. |
-| Composer | Gestionnaire de dépendances PHP | Installe Laravel et les bibliothèques backend en respectant les versions déclarées. |
-| Node.js et npm | Gestion des dépendances et ressources frontend | Permet de compiler ou préparer Tailwind CSS, Preline UI et les ressources frontend. |
-| Git | Versionnement distribué | Trace les changements, facilite le travail par branches et permet de revenir sur une version validée. |
-| GitHub CLI (`gh`) | Interaction avec le dépôt distant | Facilite la publication, la gestion des issues et le suivi du travail depuis le terminal. |
+- **Windows :** fournit l'environnement de travail retenu par l'équipe.
+- **PowerShell :** exécute les commandes Laravel, PHP, Node.js, Git et les scripts du projet.
+- **Composer :** installe Laravel et les bibliothèques PHP selon les versions déclarées.
+- **Node.js et npm :** gèrent les ressources frontend et les outils de Tailwind CSS et Preline UI.
+- **Git :** trace les changements, facilite le travail par branches et permet de retrouver une version validée.
+- **GitHub CLI (`gh`) :** facilite la publication et le suivi des issues depuis le terminal.
 
 Les commandes principales sont exécutées depuis la racine du projet ou depuis
 le dossier Laravel concerné :
@@ -165,9 +177,12 @@ identifiant ou contenu sensible ne doit lui être transmis.
 
 ## Synthèse
 
-Le choix Laravel, MySQL, Tailwind CSS, Preline UI et Alpine.js forme une stack
-cohérente : Laravel et MySQL assurent la structure, la sécurité et la
-cohérence des données ; Tailwind CSS et Preline UI accélèrent la création
-d'interfaces responsive et accessibles ; Alpine.js ajoute uniquement les
-interactions nécessaires ; enfin, TDD et l'outillage Windows/PowerShell
-sécurisent la livraison incrémentale.
+La stack du projet est cohérente :
+
+- Laravel et MySQL assurent la structure et la cohérence des données.
+- Spatie Laravel-Permission, les Policies et Sanctum séparent la gestion des
+  rôles, les autorisations sur les ressources et l'authentification des API.
+- Tailwind CSS et Preline UI accélèrent la création d'interfaces responsive.
+- Alpine.js ajoute les interactions nécessaires sans imposer une SPA.
+- NativePHP ou Kotlin pourront répondre à un futur besoin d'application mobile.
+- TDD et l'outillage Windows/PowerShell sécurisent la livraison incrémentale.
