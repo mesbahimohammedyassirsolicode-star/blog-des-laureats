@@ -56,13 +56,32 @@
 - **Chapitres 03 et 04 du rapport** (`rapport/chapitres/`) contiennent encore l'ancien récit (chiffres différents) : seul le chapitre 05 a été corrigé. Les corriger si le rapport est rouvert.
 - **Sprint 1 :** démarre uniquement après un GO prononcé en Review 0.
 
-## 8. Skills disponibles
+## 8. Skills disponibles — 15 au total
+
+### 8.1. Skills spécifiques au Sprint 0 (5)
 
 - `sprint0-audit` — auditer l'état du Sprint 0 sur le dépôt et la branche.
 - `sprint0-build` — construire les 13 livrables manquants du Sprint 0.
 - `sprint0-maquette` — construire, vérifier et corriger la maquette d'accueil.
 - `sprint1-laravel` — socle Laravel 13 puis Sprint 1 (23 pts), après GO uniquement.
 - `review0` — préparer et consigner la Review 0 et la rétrospective 0.
+
+### 8.2. Skills du cycle de vie complet (10)
+
+- `init-depot` — initialiser ou mettre en conformité le dépôt Git et le README.
+- `design-thinking-definition` — vision produit et POV, à partir des 8 interviews réelles uniquement.
+- `scrum-sprint-planning` — planifier un sprint (Sprint 1 : 23 pts), tâches de moins de 8 heures, après GO uniquement.
+- `scrum-sprint-retrospective` — animer et consigner la rétrospective, avec actions mesurables.
+- `architecture-logicielle` — architecture en 2 couches, schéma `erDiagram`, ADR.
+- `modelisation-uml` — diagramme de contexte, cas d'usage et diagramme de classes, tracés vers le backlog.
+- `db-migration` — migrations, modèles Eloquent, Enums, factories, seeders, MySQL 8.0.
+- `dev` — skill master : orchestre un incrément Laravel 13 sous TDD, délègue à `db-migration`, `dev-back-end` et `dev-front-end`.
+- `dev-back-end` — contrôleurs minces, FormRequest, Services, Policies, Gates, API Sanctum `/api/v1/*`.
+- `dev-front-end` — vues Blade, Tailwind v4, Preline UI, Alpine.js, responsive et mode sombre.
+
+### 8.3. Comment choisir
+
 - Choisir la skill d'après sa description, pas d'après son nom. Les exemples de sortie attendue sont dans `.agents/skills/sprint0-build/resources/examples/`.
-- Forme des skills (modèle enseignant, v2) : chaque `SKILL.md` est un routeur (Mission, Déclenchement, Missions Disponibles, Règles Obligatoires, version 1.0.0). Les instructions pas-à-pas vivent dans `missions/` sous chaque skill. Appel par commande slash : `/sprint0-audit`, `/sprint0-build`, `/sprint0-maquette`, `/sprint1-laravel`, `/review0`.
+- Les 5 skills du Sprint 0 couvrent déjà, en forme spécifique au projet, le cadrage, l'empathie, le prototypage, le backlog et la Review 0. Les 10 skills du cycle de vie les complètent, sans les dupliquer.
+- Forme des skills (modèle enseignant, v2) : chaque `SKILL.md` est un routeur (Mission, Déclenchement, Missions Disponibles, Règles Obligatoires, version 1.0.0). Les instructions pas-à-pas vivent dans `missions/` sous chaque skill. Appel par commande slash : `/sprint0-audit`, `/sprint0-build`, `/sprint0-maquette`, `/sprint1-laravel`, `/review0`, `/init-depot`, `/design-thinking-definition`, `/scrum-sprint-planning`, `/scrum-sprint-retrospective`, `/architecture-logicielle`, `/modelisation-uml`, `/db-migration`, `/dev`, `/dev-back-end`, `/dev-front-end`.
 - À la fin de chaque réponse, afficher la liste des skills mobilisés et leur version (règle 02).
