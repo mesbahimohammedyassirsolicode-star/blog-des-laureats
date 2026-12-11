@@ -1,62 +1,30 @@
-# Documentation du Blog des Lauréats
+# Documentation d'Ingénierie : Blog des Lauréats
 
-Ce dossier regroupe les documents de cadrage, d'analyse, d'architecture, de
-conception et de suivi du projet **Blog des Lauréats**.
+Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des Lauréats**.
 
-## Présentation du projet
+## Sommaire des Livrables par Phase
+- **Cadrage et Stack Technique :**
+  - [Note de cadrage (In-Scope / Out-of-Scope)](./cadrage/note-cadrage.md)
+  - [Dossier de stack technique](./cadrage/stack-technique.md)
+- **Analyse et Utilisateurs :**
+  - [Carte d'empathie](./analyse/empathie.md)
+  - [Fiches Personas](./analyse/personas.md)
+- **Produit :**
+  - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
+- **Conception et Prototypage :**
+  - [UI Kit Tailwind CSS et Preline UI](./conception/ui-kit.md)
+  - [User Flow de la page d'accueil](./conception/user-flow.md)
+  - [Spécification de la maquette Sprint 1](./conception/maquettes-sprint-1.md)
+  - [Maquette HTML interactive](./conception/maquettes/index.html)
 
-Le Blog des Lauréats est une plateforme web destinée à valoriser les parcours,
-les expériences et les réalisations des lauréats de l'EFP, avec
-l'accompagnement de Solicode Tanger.
+## Références Agiles Associées
+- [Product Backlog Scrum](../scrum/product-backlog.md)
+- [Engagement et revues des sprints](../sprints/sprint-0.md)
+- [Procès-verbal de Review 0 (brouillon)](../sprints/pv-review-0.md)
+- [Rétrospective 0 (brouillon)](../sprints/retrospective-0.md)
 
-La documentation accompagne le développement du projet selon une organisation
-Scrum et permet de conserver les décisions fonctionnelles, techniques et
-organisationnelles.
-
-## Organisation des documents
-
-### Cadrage
-
-Le dossier [`cadrage/`](./cadrage/) contient les documents qui définissent la
-vision, les objectifs, le périmètre et les parties prenantes du projet.
-
-- [`note-cadrage.md`](./cadrage/note-cadrage.md) : présentation du projet,
-  objectifs SMART, périmètre, parties prenantes et risques.
-- [`stack-technique.md`](./cadrage/stack-technique.md) : exigences techniques
-  et justification des choix de backend, base de données, frontend et tests.
-
-### Analyse
-
-Le dossier [`analyse/`](./analyse/) regroupe les études et analyses
-fonctionnelles du besoin.
-
-### Architecture
-
-Le dossier [`architecture/`](./architecture/) contient les choix
-d'architecture, les principes techniques et les modèles associés.
-
-### Conception
-
-Le dossier [`conception/`](./conception/) rassemble les éléments de conception
-fonctionnelle et technique de la solution.
-
-### Produit
-
-Le dossier [`produit/`](./produit/) contient les informations relatives au
-produit, à ses fonctionnalités et à sa priorisation.
-
-## Documents associés
-
-- [`../issues/`](../issues/) : suivi des tâches et des user stories.
-- [`../sprints/`](../sprints/) : planification et engagements des sprints.
-- [`../rapport/`](../rapport/) : rapport technique et académique du projet.
-- [`../presentations/`](../presentations/) : présentations du projet et des
-  sprints.
-
-## Conventions de contribution
-
-- Rédiger les documents en français professionnel.
-- Utiliser Markdown pour les documents textuels.
-- Ajouter des liens relatifs entre les documents du dépôt.
-- Mettre à jour les documents concernés lorsqu'une décision ou un périmètre
-  évolue.
+## Statut du Sprint 0
+- Les livrables ci-dessus sont prêts pour la Review 0.
+- La Review 0 n'a pas encore eu lieu et aucune décision GO/No-GO n'a été prononcée.
+- Les sources des besoins sont les 8 interviews du 13/11/2026 et le diagramme de contexte (3 acteurs : Administrateur, Lauréat, Visiteur).
+- Tout point non vérifié est marqué [À CONFIRMER] dans les documents concernés.
