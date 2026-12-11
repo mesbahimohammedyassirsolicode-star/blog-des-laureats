@@ -1,39 +1,75 @@
 # Chapitre 2 : Cadrage du Projet et Choix de la Stack Technique
 
-Ce chapitre synthétise la planification du Sprint 0, la délimitation du périmètre fonctionnel et les choix technologiques retenus.
+Ce chapitre présente le périmètre défini dans la note de cadrage et la stack
+technologique retenue pour le Blog des Lauréats. Les choix décrits sont ceux
+documentés pour le projet ; le dépôt actuel contient les documents de cadrage,
+mais pas encore le code ni les fichiers de dépendances de l'application.
 
 ---
 
-## 1. Planification du Sprint 0
+## 1. Engagement du Sprint 0
 
-La feuille d'engagement (`sprints/sprint-0.md`) fixe la gouvernance de l'itération initiale :
-- **Sprint Goal :** cadrer le périmètre, comprendre les usagers, ordonner le backlog MoSCoW et livrer la maquette responsive de la page d'accueil.
-- **Équipe Scrum :** Product Owner (Groupe 1), Scrum Master (Groupe 3) et Équipe de Développement Full-Stack.
-- **Engagement Sprint 0 :** 4 User Stories prioritaires totalisant **11 Story Points** (`US-01`, `US-02`, `US-03`, `US-08`).
+La feuille d'engagement (`sprints/sprint-0.md`) prévoit de finaliser le
+cadrage, de préparer l'organisation Scrum et de valider les technologies et
+l'architecture. Elle identifie ES-SARRAJ Fouad comme Product Owner et
+Mohammed Yassir Mesbahi comme Scrum Master et membre de l'équipe de
+développement. Elle ne spécifie ni User Stories, ni Story Points pour ce
+sprint.
 
----
+## 2. Périmètre du Produit
 
-## 2. Note de Cadrage et Périmètre (In / Out-of-Scope)
+Selon la note de cadrage (`docs/cadrage/note-cadrage.md`), le produit comprend
+une plateforme web de gestion et de publication ainsi qu'une application
+mobile destinée à la consultation en lecture seule.
 
-La note de cadrage (`docs/cadrage/note-cadrage.md`) distingue strictement les fonctionnalités cibles des exclusions :
-- **Fonctionnalités In-Scope (MVP) :**
-  - Consultation publique de la page d'accueil avec articles récents et filtres par catégorie.
-  - Lecture complète d'un article avec fiche profil du lauréat.
-  - Rédaction d'articles par les lauréats avec workflow de modération (*Brouillon*, *Soumis*, *Publié*).
-  - Administration des catégories, des utilisateurs et des rôles.
-- **Exclusions Out-of-Scope :**
-  - Messagerie instantanée ou forum communautaire temps réel.
-  - Application mobile native lors des premiers sprints web.
-  - Publicité, monétisation ou commentaires anonymes.
-- **Contraintes clés :** conformité RGPD, sécurité OWASP, accessibilité WCAG AA et approche mobile-first.
+### Inclus dans le périmètre
 
----
+- **Plateforme web :** consulter et rechercher des articles, filtrer par
+  catégorie, lire un article et consulter le profil de son auteur.
+- **Gestion web :** authentifier les utilisateurs, contrôler les accès,
+  créer et modifier les articles pour les utilisateurs autorisés, gérer les
+  catégories et les profils, et administrer les statuts de publication.
+- **Application mobile :** afficher le catalogue des articles publiés et les
+  lire. La rédaction, la modification, la modération et l'administration sont
+  réservées à la plateforme web.
 
-## 3. Justification de la Stack Technique
+### Hors périmètre
 
-Le dossier technique (`docs/cadrage/stack-technique.md`) valide cinq briques principales :
-- **Backend — Laravel 13 (PHP 8.2+) :** architecture MVC découplée avec couche Service, ORM Eloquent et protection native contre les injections SQL et CSRF.
-- **Base de données — MySQL :** moteur relationnel fiable pour gérer Articles, Catégories et Utilisateurs.
-- **Interface — Tailwind CSS & Preline UI :** composants accessibles et cohérents permettant un prototypage rapide.
-- **Réactivité client — Alpine.js :** interactions légères sans complexité SPA lourde (filtres en direct, menu mobile, modale).
-- **Sécurité — Policies/Gates & Spatie RBAC :** gestion fine des permissions par rôle (*Administrateur*, *Lauréat*, *Apprenant*).
+La messagerie instantanée, le paiement en ligne et les fonctionnalités de
+réseau social complexe (abonnements, fil d'actualité et interactions
+avancées) ne font pas partie du périmètre défini.
+
+## 3. Stack Technique Documentée
+
+Les choix ci-dessous reprennent le dossier technique
+(`docs/cadrage/stack-technique.md`) et la stack prévue dans le README du projet.
+
+- **Backend : Laravel 13** est la version visée dans la note de cadrage.
+  L'application est prévue comme un monolithe web rendu côté serveur, avec
+  MVC, vues Blade, ORM Eloquent et une couche Service pour isoler la logique
+  métier des contrôleurs.
+- **Base de données : MySQL**, retenu comme unique SGBD relationnel pour
+  conserver les relations entre utilisateurs, articles, catégories et
+  profils.
+- **Présentation : Tailwind CSS et Preline UI**, intégrés aux vues Blade pour
+  construire les interfaces responsive.
+- **Interactions côté client : Alpine.js**, pour les interactions légères,
+  sans introduire une SPA.
+- **Contrôle d'accès :** authentification Laravel, Policies Laravel pour les
+  autorisations sur les ressources et Spatie Laravel-Permission pour les
+  rôles et permissions. Le dossier technique prévoit Sanctum pour
+  l'authentification de l'API ; le contrat d'API partagé avec le mobile reste
+  à définir.
+
+## 4. Canal Mobile et État de Réalisation
+
+L'application mobile est bien incluse dans le périmètre fonctionnel, mais la
+technologie de réalisation n'est pas encore arrêtée. Le dossier technique
+présente NativePHP et Kotlin comme options à évaluer, et non comme deux
+technologies déjà adoptées. Le dépôt ne contient actuellement ni application
+mobile ni application Laravel permettant de confirmer leur mise en œuvre.
+
+La stack décrite dans ce chapitre correspond donc aux choix documentés du
+projet. Les versions des dépendances, la configuration effective et
+l'intégration de l'API seront à confirmer dans le dépôt de l'application lors
+de leur réalisation.
