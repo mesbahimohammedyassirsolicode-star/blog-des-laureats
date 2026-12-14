@@ -39,7 +39,7 @@ style: |
 
 <!-- _class: title -->
 
-<div class="logos"><img src="../../../../presentations/images/ofppt-logo.png" alt="Logo OFPPT"><img src="../../../../presentations/images/solicode-logo.png" alt="Logo Solicode"></div>
+<div class="logos"><img src="../../../../.agents/skills/marp/assets/ofppt-logo.png" alt="Logo OFPPT"><img src="../../../../.agents/skills/marp/assets/solicode-logo.png" alt="Logo Solicode"></div>
 
 # Projet Technique
 ## Gestion de restaurant
