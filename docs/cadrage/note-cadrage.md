@@ -84,16 +84,11 @@ périmètre inclus du projet.
 - Gestion des statuts de publication des articles.
 - Affichage d'une réponse adaptée lorsqu'un contenu demandé n'existe pas.
 
-#### Application Mobile
 
-- Affichage du catalogue des articles publiés.
-- Lecture complète des articles.
-- Mode consultation / lecture seule pour les apprenants et les visiteurs en
-  déplacement.
 
 ### Out-of-Scope (Périmètre exclu)
 
-#### Sur l'application mobile
+####  l'application mobile
 
 - Rédaction d'articles.
 - Modification d'articles.
