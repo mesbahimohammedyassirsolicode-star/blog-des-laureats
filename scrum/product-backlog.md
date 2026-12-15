@@ -1,82 +1,127 @@
-# Product Backlog : Blog des Lauréats
+# Product Backlog initial — Blog des Lauréats
 
-- Projet : Blog des Lauréats.
-- Étudiant : Mohammed Yassir Mesbahi.
-- Encadrant : ES-SARRAJ Fouad.
-- Date : 04/12/2026, statut : backlog initial de Sprint 0, à valider avec les utilisateurs avant le Sprint 1.
-- Sources : interviews du 13/11/2026 (8 personnes : Zindine Hayani, Amzian Yasmine, Siham, Mestapha, Rajae, Mouad, Yasmine, Mariam), synthèse d'empathie, diagramme de contexte (3 acteurs : Administrateur, Lauréat, Visiteur).
-- Format : « En tant que [acteur], je veux [objectif], afin de [bénéfice] ».
-- Priorités MoSCoW : Must = indispensable pour la V1, Should = important mais pas bloquant, Could = si le temps le permet.
-- Points : estimation relative de l'effort (suite de Fibonacci : 2, 3, 5, 8), à confirmer en Sprint Planning, pas des heures.
+- **Projet :** Blog des Lauréats.
+- **Product Owner :** rôle à confirmer lors de l'atelier ; l'énoncé de l'exercice désigne le formateur, tandis que la note de cadrage indique « Groupe 1 ».
+- **Statut :** proposition initiale à discuter avec le Product Owner ; elle ne prétend pas avoir déjà été validée.
+- **Sources :** [Note de cadrage](../docs/cadrage/note-cadrage.md), [Vision Produit](../docs/produit/vision-produit.md), [Personas](../docs/analyse/personas.md), interviews du 13/11/2026 et diagramme de contexte.
+- **Format :** « En tant que [acteur], je veux [objectif], afin de [bénéfice]. »
+- **Story Points :** estimation relative de complexité, effort et incertitude, pas une durée ; valeurs utilisées : **1, 2, 3, 5, 8**.
 
-## 1. Épopées (Epics)
-- Epic A — Consulter et découvrir (Visiteur) : US-01, US-02, US-03, US-06, US-08, US-04, US-05, US-07.
-- Epic B — Publier (Lauréat) : US-09, US-10, US-11.
-- Epic C — Gérer et modérer (Administrateur) : US-12, US-13.
-- Epic D — Interagir et personnaliser (Visiteur) : US-14, US-15, US-16.
+## 1. Règles de rédaction et critères INVEST
 
-## 2. Backlog ordonné
-- US-01 — Must, 5 pts — En tant que visiteur, je veux consulter la liste des articles publiés, avec une image et une description courte pour chacun, afin de choisir vite ce qui m'intéresse. Source : Mariam, Mouad, Zindine.
-- US-02 — Must, 5 pts — En tant que visiteur, je veux lire un article complet avec une structure claire (titre, image, sections), afin de comprendre le contenu sans effort. Source : Zindine (« structure des articles »).
-- US-03 — Must, 3 pts — En tant que visiteur, je veux filtrer les articles par catégorie et par niveau, afin de trouver les articles adaptés à mon niveau. Source : Amzian, Yasmine.
-- US-06 — Must, 3 pts — En tant que visiteur, je veux rechercher un article par titre ou mot-clé, afin de retrouver rapidement un contenu précis. Source : Empathy Map, pain « difficulté à trouver rapidement les articles ».
-- US-08 — Must, 3 pts — En tant que visiteur, je veux consulter le profil d'un lauréat et voir ses articles, afin de découvrir qui a écrit et ce qu'il a publié. Source : Mestapha (« lauréats profile »).
-- US-09 — Must, 8 pts — En tant que lauréat, je veux rédiger et publier un article (titre, image, contenu), afin de partager mon expérience. Source : rôle Lauréat (diagramme de contexte).
-- US-10 — Must, 3 pts — En tant que lauréat, je veux modifier et supprimer mes propres articles, afin de corriger ou retirer un contenu. Source : rôle Lauréat (diagramme de contexte).
-- US-12 — Must, 5 pts — En tant qu'administrateur, je veux modérer les articles (valider ou refuser avant publication), afin de garder un contenu de qualité. Source : rôle Administrateur (diagramme de contexte).
-- US-13 — Must, 5 pts — En tant qu'administrateur, je veux gérer les utilisateurs, afin de contrôler qui peut publier. Source : rôle Administrateur (diagramme de contexte).
-- US-04 — Should, 2 pts — En tant que visiteur, je veux trier / filtrer les articles par nombre de vues, afin de voir les articles les plus lus. Source : Rajae.
-- US-05 — Should, 2 pts — En tant que visiteur, je veux filtrer les articles par date / ancienneté, afin de voir les plus récents ou les plus anciens. Source : Yasmine (« filter by age ») — sens à confirmer, voir §5.
-- US-07 — Should, 3 pts — En tant que visiteur, je veux consulter l'historique des articles, afin de retrouver les anciennes publications. Source : Siham, Mestapha (« histourique »).
-- US-11 — Should, 3 pts — En tant que lauréat, je veux gérer mon profil personnel, afin de présenter qui je suis aux visiteurs. Source : Mestapha (« profile personel »).
-- US-14 — Should, 5 pts — En tant que visiteur, je veux commenter un article, afin de réagir et poser des questions à l'auteur. Source : Mouad (« phase de comments »).
-- US-15 — Could, 5 pts — En tant que visiteur, je veux recevoir des recommandations d'articles, afin de découvrir des contenus qui m'intéressent. Source : Siham (« Recomondation »).
-- US-16 — Could, 3 pts — En tant que visiteur, je veux activer le mode sombre, afin de lire confortablement. Source : Mariam (« dark mode »).
+Chaque story exprime une valeur pour un acteur, reste négociable avec le Product Owner et reçoit une priorité et une estimation propres. Les critères de vérification rendent le résultat testable. Les demandes trop larges sont découpées en unités estimables de 8 points maximum.
 
-## 3. Totaux MoSCoW
-- Total : 16 stories, 63 points.
-- Must : 9 stories, 40 points.
-- Should : 5 stories, 15 points.
-- Could : 2 stories, 8 points.
+- **I — Indépendante :** limiter les dépendances ; les dépendances restantes sont précisées lors du Sprint Planning.
+- **N — Négociable :** la story décrit un besoin, pas une solution technique imposée, sauf contrainte technique explicitement demandée.
+- **V — Valeur :** le bénéfice pour le visiteur, le lauréat, l'administrateur ou l'application mobile est formulé.
+- **E — Estimable :** le périmètre et les critères permettent une première estimation ; les points seront discutés avec le Product Owner.
+- **S — Petite :** les stories estimées à plus de 8 points devront être redécoupées.
+- **T — Testable :** chaque story comporte un résultat observable à vérifier.
 
-## 4. Critères d'acceptation des 9 stories Must
-- US-01 — Given des articles publiés existent, When j'ouvre la page d'accueil, Then je vois chaque article avec son image, son titre et une description courte.
-- US-01 — Given il n'y a aucun article publié, When j'ouvre la page, Then je vois un message clair (« Aucun article pour le moment »), pas une page vide.
-- US-02 — Given je clique sur un article, When la page s'ouvre, Then je vois le titre, l'image, le contenu structuré et le nom de l'auteur.
-- US-02 — Le contenu est lisible : langue simple, paragraphes courts (besoin d'Amzian : « langue basic pour débutant »).
-- US-03 — Given je choisis une catégorie, When la liste se met à jour, Then je ne vois que les articles de cette catégorie ; même comportement pour le filtre par niveau ; les deux filtres peuvent se combiner.
-- US-06 — Given je tape un mot-clé, When je lance la recherche, Then je vois uniquement les articles dont le titre ou le contenu contient ce mot ; Given aucun résultat, Then un message l'indique.
-- US-08 — Given je clique sur le nom d'un auteur, When son profil s'ouvre, Then je vois sa présentation et la liste de ses articles publiés.
-- US-09 — Given je suis connecté en tant que lauréat, When je remplis titre + contenu et je publie, Then mon article est enregistré et soumis à modération.
-- US-09 — Le titre et le contenu sont obligatoires : sans eux, la publication est refusée avec un message d'erreur clair.
-- US-10 — Given je suis l'auteur d'un article, When je le modifie, Then les changements sont enregistrés ; je ne peux pas modifier l'article d'un autre lauréat.
-- US-10 — Given je supprime mon article, When je confirme, Then il disparaît de la liste publique.
-- US-12 — Given un article est en attente, When l'admin le valide, Then il devient visible par les visiteurs ; When l'admin le refuse, Then il reste invisible et l'auteur est informé.
-- US-12 — Un visiteur ne voit jamais un article non validé.
-- US-13 — Given je suis admin, When j'ouvre la gestion des utilisateurs, Then je vois la liste des comptes avec leur rôle, et je peux changer un rôle ou désactiver un compte.
-- Critères des stories Should et Could (US-04, US-05, US-07, US-11, US-14, US-15, US-16) : à écrire au moment du Sprint Planning, avant de développer chaque story.
+Les Story Points ci-dessous sont des **estimations initiales proposées**, à confirmer avec le Product Owner. Ils ne constituent pas une estimation approuvée.
 
-## 5. Sprint 1 proposé (à valider en Sprint Planning)
-- Objectif : un blog minimum qui fonctionne — on peut publier un article, il est modéré, et un visiteur peut le lire et le trouver.
-- US-01 Consulter la liste des articles, 5 pts.
-- US-02 Lire un article, 5 pts.
-- US-09 Rédiger et publier un article, 8 pts.
-- US-12 Modérer les articles, 5 pts.
-- Total Sprint 1 proposé : 23 points.
-- Reste des Must (US-03, US-06, US-08, US-10, US-13 = 17 points) : Sprint 2, sauf si la vélocité permet d'en prendre plus.
+## 2. Epics
 
-## 6. Definition of Done
-- Tous les critères d'acceptation de la story sont vérifiés.
-- La story respecte les exigences transversales : interface simple et minimaliste avec navigation bien organisée, descriptions courtes et articles courts et clairs, langue simple accessible aux débutants, articles avec images.
-- Elle est testée et elle fonctionne dans le navigateur.
-- Le code est relu (ou revu avec l'encadrant).
+- **Epic A — Lecture & Recherche :** US-01, US-02, US-03A, US-07, US-10, US-12.
+- **Epic B — Auteurs & Profils :** US-04, US-09.
+- **Epic C — Rédaction & Modération :** US-05, US-06, US-08A.
+- **Epic D — Administration & API :** US-03B, US-08B, US-11.
 
-## 7. Points ouverts
-- US-05 « filter by age » : Yasmine demande « filter by age », interprété ici comme filtrer par date / ancienneté de l'article, mais cela peut aussi vouloir dire filtrer par âge du lecteur [À CONFIRMER avec Yasmine avant de développer US-05].
-- Guide d'entretien : le repo contient les notes brutes et la synthèse d'empathie, mais pas le guide de questions utilisé le 13/11/2026 [À COMPLÉTER si le guide existe].
-- Les points des stories sont des estimations à confirmer en Sprint Planning.
+US-03 est scindée pour séparer le besoin du visiteur (filtrer) de celui de l'administrateur (gérer les catégories). US-08 est scindée pour séparer la modération éditoriale de la gestion des rôles et permissions.
+
+## 3. Backlog ordonné selon MoSCoW
+
+### Must Have — indispensable pour une première version utile
+
+1. **US-01 — Lire un article complet** — Epic Lecture & Recherche — **5 points**
+   En tant que visiteur, je veux lire un article publié dans une mise en page claire, afin de comprendre l'expérience partagée par le lauréat.
+   **Vérification :** l'article publié affiche son titre, son image si elle existe, son contenu et son auteur ; un article non publié n'est pas accessible au public.
+
+2. **US-02 — Voir les derniers articles sur l'accueil** — Epic Lecture & Recherche — **5 points**
+   En tant que visiteur, je veux voir les articles publiés les plus récents sur l'accueil, afin de découvrir rapidement les nouveaux contenus.
+   **Vérification :** l'accueil affiche des articles publiés par date décroissante et présente un état clair si aucun article n'est publié.
+
+3. **US-03A — Filtrer les articles par catégorie** — Epic Lecture & Recherche — **3 points**
+   En tant que visiteur, je veux afficher les articles d'une catégorie, afin de trouver des sujets qui m'intéressent.
+   **Vérification :** après le choix d'une catégorie, seuls les articles publiés correspondants sont affichés.
+
+4. **US-03B — Gérer les catégories** — Epic Administration & API — **3 points**
+   En tant qu'administrateur, je veux créer, modifier et désactiver une catégorie, afin de garder les articles organisés par sujet.
+   **Vérification :** une catégorie créée ou modifiée est disponible pour classer les articles ; une catégorie désactivée ne peut plus être choisie pour un nouvel article.
+
+5. **US-04 — Se connecter et modifier son profil** — Epic Auteurs & Profils — **5 points**
+   En tant que lauréat, je veux me connecter et modifier les informations de mon profil, afin de présenter un profil à jour aux visiteurs.
+   **Vérification :** après connexion, le lauréat peut enregistrer ses propres informations ; il ne peut pas modifier le profil d'un autre utilisateur.
+
+6. **US-05 — Rédiger et modifier un article avec des tags** — Epic Rédaction & Modération — **8 points**
+   En tant que lauréat connecté, je veux rédiger ou modifier mon article et lui associer des tags, afin de partager mon expérience et aider les lecteurs à retrouver son sujet.
+   **Vérification :** le lauréat peut enregistrer son titre et son contenu avec les tags choisis ; il ne peut pas modifier l'article d'un autre auteur.
+
+7. **US-06 — Suivre le cycle de validation d'un article** — Epic Rédaction & Modération — **8 points**
+   En tant que lauréat, je veux soumettre mon brouillon et suivre son statut jusqu'à sa publication ou son archivage, afin de savoir où en est mon article.
+   **Vérification :** l'article suit les statuts autorisés « brouillon → en attente → publié → archivé » ; seul un article publié est visible publiquement. Les décisions de validation sont couvertes par US-08A.
+
+8. **US-07 — Rechercher et filtrer sans rechargement** — Epic Lecture & Recherche — **5 points**
+   En tant que visiteur, je veux rechercher des articles par mot-clé et combiner ma recherche avec les filtres disponibles, afin de trouver un contenu précis rapidement.
+   **Vérification :** les résultats correspondent au mot-clé et aux filtres choisis, se mettent à jour sans rechargement complet et affichent un message lorsqu'il n'y a aucun résultat.
+
+9. **US-08A — Modérer les articles** — Epic Rédaction & Modération — **5 points**
+   En tant qu'administrateur, je veux examiner un article en attente et le publier ou le refuser, afin de garantir la qualité du contenu public.
+   **Vérification :** un article publié devient visible ; un article refusé reste invisible et son auteur peut connaître la décision.
+
+10. **US-08B — Gérer les rôles et permissions** — Epic Administration & API — **5 points**
+    En tant qu'administrateur, je veux attribuer les rôles et permissions des comptes, afin que chacun accède uniquement aux actions autorisées.
+    **Vérification :** un compte sans permission ne peut pas exécuter l'action protégée, même en accédant directement à son URL.
+
+### Should Have — important, mais pouvant suivre le socle essentiel
+
+11. **US-09 — Consulter l'annuaire des lauréats** — Epic Auteurs & Profils — **3 points**
+    En tant que visiteur, je veux parcourir l'annuaire des lauréats et ouvrir un profil, afin de découvrir les auteurs et leurs parcours.
+    **Vérification :** chaque profil public présente les informations disponibles et les articles publiés de son auteur.
+
+12. **US-11 — Consulter les articles via l'API JSON Sanctum** — Epic Administration & API — **8 points**
+    En tant qu'application mobile de lecture, je veux récupérer les articles publiés via une API JSON sécurisée, afin de proposer les mêmes contenus validés que la plateforme web.
+    **Vérification :** l'API renvoie les articles publiés dans un format JSON documenté, applique l'accès prévu par Sanctum et n'expose aucun article non publié.
+
+### Could Have — utile si la capacité du Sprint le permet
+
+13. **US-10 — Voir le temps de lecture estimé** — Epic Lecture & Recherche — **1 point**
+    En tant que visiteur, je veux voir une estimation du temps de lecture, afin de choisir un article adapté au temps dont je dispose.
+    **Vérification :** un temps estimé est affiché sur l'article à partir de son contenu.
+
+14. **US-12 — Partager un article** — Epic Lecture & Recherche — **2 points**
+    En tant que visiteur, je veux partager le lien d'un article publié, afin de le faire découvrir à d'autres personnes.
+    **Vérification :** le lien partagé ouvre l'article correspondant ; aucun article non publié ne peut être partagé publiquement.
+
+### Won't Have — exclu de la première version
+
+- Messagerie instantanée.
+- Réseau social avancé (abonnements, fil d'actualité ou interactions complexes).
+- Paiement en ligne.
+
+Ces éléments sont hors du périmètre initial de la note de cadrage. Ils pourront être réévalués ultérieurement, mais ne sont pas prévus pour la première version.
+
+## 4. Synthèse des estimations proposées
+
+- **Must Have :** 10 stories, **52 points**.
+- **Should Have :** 2 stories, **11 points**.
+- **Could Have :** 2 stories, **3 points**.
+- **Total :** 14 stories, **66 points**.
+
+L'ordre proposé place d'abord les fonctionnalités indispensables à la lecture, à la publication et à la modération. Le Product Owner peut le modifier après discussion de la valeur, des risques et des dépendances.
+
+## 5. Validation et points à confirmer avec le Product Owner
+
+- Confirmer l'ordre des Must Have et le périmètre prévu pour le prochain Sprint.
+- Confirmer les estimations de Story Points et redécouper toute story évaluée au-delà de 8 points.
+- Préciser les informations modifiables dans un profil, les champs d'un article et le vocabulaire des tags/catégories.
+- Définir les transitions autorisées entre statuts, les règles de refus et les notifications à l'auteur.
+- Définir les rôles exacts, leurs permissions et le niveau d'authentification requis par l'API mobile Sanctum.
+- Confirmer l'identité du Product Owner : l'énoncé désigne le formateur, tandis que la note de cadrage désigne le Groupe 1.
+- Confirmer que les stories et critères d'acceptation représentent bien la priorité du Product Owner.
 
 ## Documents associés
-- [Carte d'Empathie](../docs/analyse/empathie.md)
-- [Fiches Personas](../docs/analyse/personas.md)
+
+- [Note de cadrage](../docs/cadrage/note-cadrage.md)
 - [Vision Produit](../docs/produit/vision-produit.md)
+- [Personas](../docs/analyse/personas.md)
