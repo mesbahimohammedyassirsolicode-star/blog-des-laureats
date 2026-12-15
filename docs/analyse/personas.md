@@ -1,46 +1,114 @@
-# Fiches Personas : Blog des Lauréats
+# Fiches Personas — Blog des Lauréats
 
-Les trois personas ci-dessous sont des archétypes synthétisés à partir des 8 interviews du 13/11/2026 : Zindine Hayani, Amzian Yasmine, Siham, Mestapha, Rajae, Mouad, Yasmine et Mariam.
-Source : [Carte d'Empathie](./empathie.md) et notes brutes des interviews.
-Aucun âge, nom de famille, métier, citation ou profil LinkedIn/GitHub n'est inventé ici : les notes ne donnent ni âge, ni métier, ni citation verbatim pour ces personnes.
-Les notes ne précisent pas non plus qui est apprenant, lauréat ou formateur : les archétypes sont donc construits à partir des besoins exprimés, pas à partir d'un rôle attribué à une personne nommée.
+Ces trois Personas sont des archétypes de travail destinés à guider les choix du produit. Les noms, âges et rôles indiqués pour cet exercice sont ceux fournis dans la consigne ; ils ne sont pas attribués aux personnes nommées dans les huit interviews du projet.
 
-## 1. Persona 1 : Visiteur — Apprenant lecteur
-- **Rôle :** visiteur qui consulte les articles publiés, sans publier lui-même.
-- **Besoins exprimés lors des interviews du 13/11/2026 :**
-  - Zindine : interface minimaliste, articles avec images, structure claire des articles.
-  - Amzian : articles par niveaux, langue simple et basique pour débutant.
-  - Rajae : filtrer les articles par nombre de vues.
-  - Yasmine : filtrer par âge [À CONFIRMER].
-  - Mariam : articles avec images, mode sombre, barre de navigation bien organisée, articles courts.
-  - Mouad : facilité d'usage, organisation des articles, descriptions courtes.
-- **Objectifs :** trouver vite un article utile, comprendre son contenu sans effort, retrouver les articles déjà vus.
-- **Frustrations :** difficulté à trouver rapidement les articles, contenu mal organisé, descriptions trop longues, navigation compliquée.
-- **Scénario d'usage :** il ouvre la page d'accueil, filtre par catégorie et par niveau, lit la description courte d'une carte, puis ouvre l'article complet.
+**Attention aux sources :** la Carte d'Empathie actuelle précise que les notes d'interview ne contiennent pas de verbatims et n'attribuent pas de rôles aux personnes. Les phrases ci-dessous sont donc des formulations synthétiques de Persona, pas des citations réellement prononcées. Les détails de contexte et les frustrations issus de la référence de l'exercice restent à confirmer avec les notes originales.
 
-## 2. Persona 2 : Lauréat — Auteur
-- **Rôle :** lauréat qui rédige et publie ses propres articles, et gère son profil.
-- **Besoins exprimés lors des interviews du 13/11/2026 :**
-  - Mestapha : profils de lauréats et profil personnel.
-  - Siham : historique et références des articles, mise en page des articles.
-  - Les besoins de publication et de gestion de ses propres articles viennent du rôle Lauréat défini dans le diagramme de contexte, pas d'une personne interviewée nommée.
-- **Objectifs :** partager son expérience par un article, présenter qui il est aux visiteurs, retrouver ses articles publiés.
-- **Frustrations :** aucune frustration d'auteur n'est exprimée dans les notes du 13/11/2026 [À CONFIRMER par un entretien auteur avant le Sprint 1].
-- **Scénario d'usage :** il se connecte, rédige un article avec titre, image et contenu, le soumet à modération, puis le retrouve dans la liste publique une fois validé.
+## Persona Primaire 1 — Youssef, apprenant
 
-## 3. Persona 3 : Administrateur — Modérateur
-- **Rôle :** administrateur qui modère les articles et gère les utilisateurs.
-- **Besoins exprimés :** aucun besoin d'administrateur n'est exprimé par une personne nommée dans les interviews du 13/11/2026.
-- **Besoins issus du rôle :** selon le diagramme de contexte, l'Administrateur gère le contenu du blog ; selon le backlog, il modère les articles et gère les utilisateurs.
-- **Objectifs :** garder un contenu de qualité, valider ou refuser les articles avant publication, contrôler qui peut publier.
-- **Frustrations :** aucune frustration d'administrateur n'est exprimée dans les notes du 13/11/2026 [À CONFIRMER par un entretien avec l'encadrant avant le Sprint 1].
-- **Scénario d'usage :** il ouvre la liste des articles en attente, valide un article qui devient visible, ou le refuse et l'auteur en est informé.
+### Identité et profil quotidien
 
-## Règle de lecture
-- Ces personas sont des archétypes de travail pour le Sprint 0, pas des profils de personnes réelles.
-- Chaque besoin ci-dessus est tracé vers une personne nommée ou vers le rôle du diagramme de contexte ; tout le reste est marqué [À CONFIRMER].
+- **Âge :** 21 ans, selon la consigne de l'exercice.
+- **Rôle :** apprenant en 2e année de Développement Web.
+- **Contexte :** prépare son premier stage et son entretien technique. Il cherche des retours d'expérience qui l'aident à se préparer.
 
-## Documents associés
-- [Carte d'Empathie](./empathie.md)
+### Citation de Persona
+
+> **Phrase de synthèse, non verbatim :** « Je cherche des retours concrets pour mieux préparer mon premier stage et mon entretien technique. »
+
+### Objectifs et motivations
+
+- Trouver des retours d'expérience utiles et proches de sa situation.
+- Comprendre les attentes d'un entretien technique et se préparer au premier stage.
+- Lire facilement des articles adaptés à son niveau.
+
+### Frustrations et points de blocage
+
+- Les contenus généralistes peuvent manquer de contexte local.
+- Chercher des exemples pertinents sur plusieurs sources peut prendre du temps.
+- Le manque de préparation peut provoquer de l'inquiétude avant un entretien ou un stage.
+
+Ces frustrations sont issues de la référence fournie avec l'exercice et sont à confirmer auprès des utilisateurs.
+
+### Scénario d'usage
+
+Youssef ouvre le blog, filtre les articles selon un sujet qui l'intéresse, repère un retour d'expérience lié à son entretien technique, puis lit l'article et consulte le profil de son auteur.
+
+## Persona Primaire 2 — Sara, lauréate en poste
+
+### Identité et profil quotidien
+
+- **Âge :** 24 ans, selon la consigne de l'exercice.
+- **Rôle :** lauréate en poste.
+- **Contexte :** souhaite partager ses conseils et son parcours, mais ne veut pas consacrer son temps à gérer un blog personnel.
+
+### Citation de Persona
+
+> **Phrase de synthèse, non verbatim :** « Je veux transmettre mon expérience sans devoir gérer un blog en plus de mon travail. »
+
+### Objectifs et motivations
+
+- Partager des conseils issus de son expérience professionnelle avec les apprenants.
+- Publier sans devoir gérer elle-même l'hébergement et la conception d'un blog.
+- Présenter son parcours et ses articles dans un profil auteur.
+
+### Frustrations et points de blocage
+
+- Le temps nécessaire pour créer et maintenir un blog personnel.
+- Des conseils et contenus partagés sur différents services peuvent être difficiles à retrouver.
+- L'incertitude sur la qualité d'un article avant publication peut freiner le partage.
+
+Ces frustrations reprennent la référence de l'exercice ; elles ne sont pas confirmées comme des verbatims dans les notes actuellement disponibles.
+
+### Scénario d'usage
+
+Sara se connecte, rédige un article et l'enregistre en brouillon. Elle le reprend quand elle a du temps, le soumet à la modération, puis retrouve son article et son profil une fois la publication validée.
+
+## Persona Secondaire — Karim, formateur et modérateur
+
+### Identité et profil quotidien
+
+- **Âge :** 39 ans, selon la consigne de l'exercice.
+- **Rôle :** formateur et modérateur ; vérifie les articles avant leur publication.
+- **Contexte :** accompagne les apprenants et contribue à la qualité des contenus partagés par les lauréats.
+
+### Citation de Persona
+
+> **Phrase de synthèse, non verbatim :** « Je veux relire les articles et vérifier leur qualité avant qu'ils soient publiés. »
+
+### Objectifs et motivations
+
+- Vérifier la clarté et la qualité des articles soumis.
+- Publier les articles conformes ou demander des corrections précises.
+- Aider les expériences des lauréats à rester accessibles aux promotions suivantes.
+
+### Frustrations et points de blocage
+
+- Sans espace centralisé, les témoignages et retours peuvent être difficiles à retrouver.
+- Le suivi manuel des contenus et des promotions peut compliquer l'organisation.
+- Sans outil de modération dédié, la relecture et les demandes de correction manquent de structure.
+
+Ces points sont des besoins de rôle et des éléments de la référence pédagogique ; ils restent à confirmer avec le formateur.
+
+### Scénario d'usage
+
+Karim ouvre la liste des articles en attente, lit un article, puis le publie s'il est prêt ou demande une correction en précisant le point à reprendre. Il vérifie ensuite que la décision et le statut sont visibles pour l'auteur.
+
+## Pourquoi deux Personas primaires et un secondaire ?
+
+- **Youssef et Sara sont primaires :** le produit doit à la fois permettre de trouver et lire les expériences (lecteur) et rendre leur partage possible (auteur). Ces deux usages constituent le cœur éditorial du blog.
+- **Karim est secondaire :** son travail de modération soutient la qualité et la fiabilité des contenus destinés aux lecteurs.
+
+## Règle de lecture et limites
+
+- Les noms et les âges sont utilisés comme données de scénario fournies par l'exercice ; ne pas les présenter comme des caractéristiques vérifiées des personnes interviewées.
+- Les trois phrases de Persona résument les besoins ; aucune n'est un verbatim.
+- Les scénarios décrivent des parcours souhaités, pas des comportements observés.
+- Aucun nom de famille, employeur, compétence technique ou autre détail biographique n'est ajouté sans source.
+
+## Sources
+
+- [Carte d'Empathie du projet](./empathie.md)
 - [Vision Produit](../produit/vision-produit.md)
 - [Product Backlog](../../scrum/product-backlog.md)
+- [Référence pédagogique de l'exercice](https://github.com/labs-web/solution-imitation-n3/blob/main/sprint-00/docs/analyse/personas.md)
