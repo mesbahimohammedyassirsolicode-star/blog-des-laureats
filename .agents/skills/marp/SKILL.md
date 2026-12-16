@@ -82,7 +82,7 @@ theme: default
 paginate: true
 size: 16:9
 header: "Solicode — Présentation"
-footer: "Projet Technique individuel"
+footer: "Blog des Lauréats"
 style: |
   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
   :root { --ink: #10243e; --blue: #0866c6; --aqua: #00a9b7; --lime: #c8e93a; --paper: #f6f9fc; --muted: #64748b; }

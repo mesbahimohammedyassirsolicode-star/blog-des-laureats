@@ -1,77 +1,75 @@
-# Atelier Empathie — Blog des Lauréats
+# Atelier Empathie — Gestion de restaurant
 
-**Profil étudié :** visiteur lecteur, représenté par un persona de travail. Les sources ne permettent pas d'attribuer avec certitude un rôle précis à chaque personne interviewée.
+**Profil étudié :** gérant ou membre du personnel du restaurant, représenté par un persona de travail. Les informations détaillées restent à confirmer avec le responsable du projet.
 
 ## 1. Cinq questions ouvertes
 
 Ces questions servent à guider un prochain échange. Elles ne suggèrent pas de réponse et ne sont pas présentées comme des questions déjà posées.
 
-1. Racontez-moi la dernière fois où vous avez cherché un article.
-2. Comment avez-vous procédé pour le trouver ?
-3. Qu'avez-vous regardé avant de décider de lire cet article ?
-4. Racontez-moi une recherche qui vous a posé difficulté, si cela vous est arrivé. Qu'avez-vous fait ensuite ?
-5. Comment faites-vous pour retrouver un article que vous avez déjà consulté ?
+1. Racontez-moi la dernière fois où vous avez enregistré une commande.
+2. Comment avez-vous vérifié les plats disponibles ?
+3. Qu'avez-vous consulté avant d'associer la commande à une table ?
+4. Racontez-moi une situation où la gestion du stock ou des commandes vous a posé difficulté.
+5. Comment faites-vous aujourd'hui pour retrouver une commande ou vérifier une quantité en stock ?
 
 Pendant l'entretien, laisser la personne terminer, demander des précisions sans proposer de solution et noter séparément ses paroles et les actions réellement observées.
 
 ## 2. Carte d'Empathie à quatre quadrants
 
-**Base disponible :** synthèse des huit interviews du 13/11/2026. La carte source précise que les notes ne contiennent pas de verbatims exacts. Les éléments ci-dessous sont donc des paraphrases de cette synthèse, pas des citations.
+**Base disponible :** le contexte initial du projet décrit les besoins du gérant et du personnel. Aucun entretien réel n'est actuellement disponible pour ce cas. Les éléments ci-dessous sont donc des hypothèses à vérifier, pas des faits observés.
 
 ### Dit — propos rapportés dans la synthèse
 
-- Besoin d'une interface simple, minimaliste et facile à parcourir.
-- Souhait d'articles courts, clairs et accompagnés d'images.
-- Demande d'organiser les articles par catégories et par niveaux.
-- Souhait de filtres, d'un historique et de recommandations.
+- Besoin d'une interface simple pour consulter le menu.
+- Souhait d'enregistrer rapidement les commandes.
+- Demande d'associer chaque commande à une table.
+- Besoin de consulter et mettre à jour les stocks.
 
 ### Fait — actions décrites, non observées directement
 
-- Des personnes interrogées ont proposé des catégories et des niveaux pour organiser les articles.
-- Des personnes ont demandé des filtres, notamment par nombre de vues, ainsi qu'un historique des articles.
-- **Limite :** aucune séquence d'utilisation observée (par exemple, une personne cherchant un article sur un écran) n'est consignée dans les sources consultables. Ces demandes ne doivent pas être présentées comme des gestes observés.
+- Le personnel pourrait utiliser le menu pour prendre une commande.
+- Le gérant pourrait consulter les stocks avant de valider une disponibilité.
+- **Limite :** aucune séquence d'utilisation réelle n'est consignée. Ces besoins ne doivent pas être présentés comme des gestes observés.
 
 ### Pense — interprétations à vérifier
 
-- **Hypothèse :** le visiteur veut savoir rapidement si un article correspond à son besoin et à son niveau.
-- **Hypothèse :** une organisation peu claire rend plus difficile le choix d'un article.
-- Ces pensées sont déduites des besoins et difficultés synthétisés ; elles ne sont pas des citations ni des faits directement observés.
+- **Hypothèse :** le personnel veut savoir rapidement quels plats sont disponibles.
+- **Hypothèse :** une gestion dispersée rend plus difficile le suivi des commandes et des stocks.
+- Ces pensées sont déduites du périmètre proposé ; elles ne sont pas des faits directement observés.
 
 ### Ressent — émotions à vérifier
 
-- **Hypothèse :** la difficulté à retrouver un article peut provoquer de la frustration.
-- **Hypothèse :** des descriptions longues ou une navigation compliquée peuvent rendre la lecture moins agréable.
-- Les sources décrivent des difficultés, mais ne rapportent pas d'émotions verbatim. Demander aux utilisateurs comment ils vivent ces situations avant de confirmer ces hypothèses.
+- **Hypothèse :** une erreur de commande ou de stock peut provoquer de la frustration.
+- **Hypothèse :** une navigation compliquée peut ralentir le service.
+- Demander aux utilisateurs comment ils vivent ces situations avant de confirmer ces hypothèses.
 
 ## 3. Pains et Gains
 
 ### Pains — difficultés rapportées
 
-- Trouver rapidement un article est difficile.
-- Le contenu peut sembler mal organisé et la présentation peu claire.
-- Les descriptions trop longues compliquent le repérage.
-- Retrouver d'anciennes publications peut être difficile.
-- Une navigation compliquée peut freiner la consultation.
+- Trouver rapidement le statut d'une commande peut être difficile.
+- Les disponibilités des plats peuvent être mal organisées.
+- Une information de stock obsolète peut provoquer une commande indisponible.
+- Retrouver une commande précédente peut être difficile.
+- Une navigation compliquée peut ralentir le service.
 
 ### Gains — bénéfices souhaités dans la synthèse
 
-- Une interface simple, minimaliste et facile à parcourir.
-- Des articles courts, clairs, structurés et accompagnés d'images.
-- Des filtres par catégorie et par niveau pour mieux repérer les contenus.
-- La possibilité de retrouver d'anciens articles et de découvrir des recommandations.
-- Une langue accessible aux débutants.
+- Une interface simple pour consulter le menu.
+- Un formulaire rapide pour enregistrer une commande.
+- L'association claire d'une commande à une table.
+- La consultation et la mise à jour des quantités en stock.
+- Des informations cohérentes accessibles au même endroit.
 
-Ces pains et gains reprennent la [Carte d'Empathie du projet](../../../../docs/analyse/empathie.md) ; ils ne signifient pas que les solutions correspondantes ont été testées ou validées.
+Les pains et gains ci-dessus sont des hypothèses issues du périmètre du projet ; ils ne signifient pas que les solutions correspondantes ont été testées ou validées.
 
 ## 4. Données à recueillir lors d'un prochain entretien
 
-- **Verbatims exacts :** aucun n'est fourni par les sources accessibles. Les noter mot pour mot avec le consentement de la personne ; ne pas mettre les paraphrases entre guillemets.
-- **Actions observées :** aucune observation directe n'est consignée. Proposer une tâche neutre, par exemple « Retrouvez un article qui vous intéresse », puis noter les étapes et hésitations sans les interpréter.
+- **Verbatims exacts :** aucun n'est fourni pour le moment. Les noter mot pour mot avec le consentement de la personne ; ne pas mettre les paraphrases entre guillemets.
+- **Actions observées :** proposer une tâche neutre, par exemple « Enregistrez une commande pour une table disponible », puis noter les étapes et les hésitations sans les interpréter.
 - **Pense et Ressent :** demander à la personne ce qu'elle cherchait et comment elle se sentait ; garder les interprétations séparées de ses propos.
-- **Point à clarifier :** la demande « filter by age » est ambiguë dans la synthèse ; demander ce que la personne voulait filtrer avant d'en tirer une conclusion.
+- **Points à clarifier :** les règles de disponibilité des tables, les produits utilisés, les liens entre plats et stocks et les droits de chaque utilisateur.
 
 ## Sources
 
-- [Carte d'Empathie existante](../../../../docs/analyse/empathie.md)
-- [Personas du projet](../../../../docs/analyse/personas.md)
-- [Vision Produit](../../../../docs/produit/vision-produit.md)
+- Présentation du projet : Gestion de restaurant

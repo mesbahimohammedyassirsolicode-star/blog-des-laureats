@@ -1,25 +1,25 @@
 # Découvrir la démarche Design Thinking
 
-**Projet technique :** Blog des Lauréats
+**Projet technique :** Gestion de restaurant
 
 Le Design Thinking est une démarche centrée sur les besoins réels des personnes. Elle aide à comprendre le bon problème avant de concevoir et de tester une solution.
 
 ## Les 5 étapes
 
 1. **Empathie — comprendre les personnes.** Écouter et observer les utilisateurs pour comprendre leurs besoins, leurs difficultés et leur contexte, sans supposer les réponses.
-   - **Exemple du projet :** les huit interviews du 13/11/2026 font ressortir des difficultés à trouver rapidement les articles, un contenu parfois mal organisé et des descriptions trop longues. Ce sont des constats synthétisés, pas des citations mot à mot.
+   - **Exemple du projet :** comprendre comment le personnel prend une commande, vérifie la disponibilité des plats, associe une table et consulte les stocks. Ces observations restent à réaliser auprès des utilisateurs.
 
 2. **Définition — choisir le problème à résoudre.** Regrouper les observations et formuler un besoin clair, sans décider trop tôt de la solution.
-   - **Exemple du projet :** le problème retenu dans la Vision Produit est que les visiteurs ont du mal à trouver rapidement des articles, parce que le contenu est mal organisé et les descriptions trop longues.
+   - **Exemple du projet :** le problème à confirmer est la gestion dispersée des menus, commandes, tables et stocks, qui peut provoquer des erreurs ou ralentir le service.
 
 3. **Idéation — imaginer plusieurs solutions.** Chercher différentes pistes, d'abord sans les juger, puis choisir celles qui répondent le mieux au besoin.
-   - **Exemple du projet :** explorer des pistes comme classer les articles par catégorie et niveau, proposer des descriptions courtes ou ajouter une recherche. Ce sont des solutions à concevoir et à vérifier, pas des résultats déjà validés.
+   - **Exemple du projet :** explorer des pistes comme afficher les plats disponibles, enregistrer les quantités, proposer les tables disponibles ou alerter sur un stock faible. Ce sont des solutions à vérifier, pas des résultats validés.
 
 4. **Prototypage — rendre une idée visible.** Créer une version simple et peu coûteuse d'une solution pour pouvoir la montrer et recueillir des réactions.
-   - **Exemple du projet :** représenter la page d'accueil du Blog des Lauréats avec des cartes d'articles, des filtres et une recherche. Les articles de démonstration sont des exemples, pas des publications réelles.
+   - **Exemple du projet :** représenter un écran de prise de commande avec la liste des plats, les quantités, la sélection de table et le récapitulatif. Les données de démonstration sont fictives.
 
 5. **Test — apprendre en observant l'usage.** Faire essayer le prototype à des utilisateurs, observer ce qui est compris ou difficile, puis améliorer la solution ou revoir le problème.
-   - **Exemple du projet :** faire essayer la navigation, le filtrage, la recherche, la modale de lecture et l'affichage mobile. Les résultats doivent être consignés après les tests ; aucun résultat n'est présumé ici.
+   - **Exemple du projet :** faire essayer l'enregistrement d'une commande, la sélection d'une table, la mise à jour d'un stock et l'affichage mobile. Les résultats doivent être consignés après les tests ; aucun résultat n'est présumé ici.
 
 ## Le Double Diamant
 
@@ -54,6 +54,4 @@ flowchart LR
 
 ## Sources du projet
 
-- [Carte d'Empathie](../../../../docs/analyse/empathie.md)
-- [Vision Produit](../../../../docs/produit/vision-produit.md)
-- [Protocole de test de la maquette](../../../../docs/conception/maquettes-sprint-1.md)
+- Présentation du projet : Gestion de restaurant

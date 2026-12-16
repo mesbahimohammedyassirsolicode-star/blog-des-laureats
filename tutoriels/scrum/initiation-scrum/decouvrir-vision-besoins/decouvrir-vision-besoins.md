@@ -4,7 +4,7 @@ theme: default
 paginate: true
 size: 16:9
 header: "Solicode — Vision Produit & Besoins"
-footer: "Projet Technique individuel — Gestion de restaurant"
+footer: "Blog des Lauréats"
 style: |
   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
   :root { --ink: #10243e; --blue: #0866c6; --aqua: #00a9b7; --lime: #c8e93a; --paper: #f6f9fc; --muted: #64748b; }
@@ -42,7 +42,7 @@ style: |
 <div class="logos"><img src="../../../../.agents/skills/marp/assets/ofppt-logo.png" alt="Logo OFPPT"><img src="../../../../.agents/skills/marp/assets/solicode-logo.png" alt="Logo Solicode"></div>
 
 # Projet Technique
-## Gestion de restaurant
+## Blog des Lauréats
 
 **Étudiant :** Mohammed Yassir Mesbahi  
 **Encadrant :** ES-SARRAJ Fouad  
@@ -61,14 +61,14 @@ style: |
 
 ## Introduction et périmètre
 
-Le projet consiste à créer une application web de gestion de restaurant.
+Le projet consiste à créer une plateforme web de publication et de consultation d'articles d'expérience.
 
-- Gestion du menu et des plats.
-- Enregistrement et suivi des commandes.
-- Gestion des tables.
-- Suivi des stocks.
+- Lecture des articles publiés.
+- Recherche et filtres par catégorie et niveau.
+- Profils des lauréats et annuaire.
+- Publication, modération et administration.
 
-Les règles précises du restaurant restent à confirmer avec le responsable du projet.
+Les règles finales restent à confirmer avec le responsable du projet.
 
 ---
 
@@ -102,79 +102,79 @@ Cette formulation précise qui utilisera la fonctionnalité, ce que cette person
 
 ## POV — Le problème et le besoin
 
-Le gérant d'un restaurant a besoin d'un outil centralisé pour gérer le menu,
-les commandes, les tables et les stocks.
+Les visiteurs ont besoin d'une interface simple pour trouver rapidement des
+articles utiles et retrouver les anciennes publications.
 
-Une application web lui permet de retrouver et de mettre à jour ces
-informations au même endroit.
+Une plateforme centralisée leur permet de rechercher, filtrer et lire les
+articles validés au même endroit.
 
 ---
 
 ## Product Goal
 
-Créer une application web qui aide le personnel du restaurant à organiser le
-menu, enregistrer les commandes, gérer les tables et suivre les quantités en
-stock.
+Créer une plateforme web qui permet aux visiteurs de consulter les articles,
+aux lauréats de publier leurs expériences et aux administrateurs de modérer
+les contenus.
 
 ---
 
 ## User Stories
 
-### US01 — Consulter le menu
+### US-01 — Lire un article complet
 
-**En tant que membre du personnel, je veux consulter les plats et leurs prix
-afin de connaître le menu proposé.**
+**En tant que visiteur, je veux lire un article publié dans une mise en page
+claire afin de comprendre l'expérience partagée par le lauréat.**
 
 **Critères d'acceptation :**
 
-1. La liste affiche le nom et le prix de chaque plat disponible.
-2. Les plats indisponibles ne sont pas présentés comme disponibles.
-3. Un message s'affiche si aucun plat n'est enregistré.
+1. L'article affiche son titre, son image si elle existe, son contenu et son auteur.
+2. Un article non publié n'est pas accessible au public.
+3. Un message clair s'affiche si le contenu demandé n'existe pas.
 
 ---
 
 ## User Stories — suite (1/3)
 
-### US02 — Enregistrer une commande
+### US-02 — Voir les derniers articles
 
-**En tant que membre du personnel, je veux enregistrer une commande avec les
-plats et leurs quantités afin de transmettre correctement la demande en cuisine.**
+**En tant que visiteur, je veux voir les articles publiés les plus récents
+afin de découvrir rapidement les nouveaux contenus.**
 
 **Critères d'acceptation :**
 
-1. Une commande contient au moins un plat et une quantité positive pour chaque plat.
-2. Le total correspond à la somme des prix des plats multipliés par leurs quantités.
-3. Après l'enregistrement, la commande apparaît dans la liste des commandes.
+1. L'accueil affiche les articles publiés du plus récent au plus ancien.
+2. Les articles non publiés ne sont pas affichés.
+3. Un état clair s'affiche si aucun article n'est publié.
 
 ---
 
 ## User Stories — suite (2/3)
 
-### US03 — Gérer les tables
+### US-07 — Rechercher et filtrer
 
-**En tant que membre du personnel, je veux associer une commande à une table
-afin de savoir où elle doit être servie.**
+**En tant que visiteur, je veux rechercher des articles par mot-clé et
+combiner les filtres afin de trouver rapidement un contenu précis.**
 
 **Critères d'acceptation :**
 
-1. Le formulaire propose les tables enregistrées et disponibles.
-2. Une commande enregistrée affiche le numéro de sa table.
-3. Un message clair s'affiche si aucune table n'est disponible.
+1. Les résultats correspondent au mot-clé et aux filtres choisis.
+2. Les résultats se mettent à jour sans rechargement complet.
+3. Un message s'affiche lorsqu'aucun article ne correspond.
 
 ---
 
 ## User Stories — suite (3/3)
 
-### US04 — Suivre les stocks
+### US-05 — Rédiger un article
 
-**En tant que gérant, je veux consulter et mettre à jour les quantités en
-stock afin de suivre les produits disponibles.**
+**En tant que lauréat connecté, je veux rédiger ou modifier un article avec
+des tags afin de partager mon expérience.**
 
 **Critères d'acceptation :**
 
-1. La liste affiche le nom et la quantité de chaque produit enregistré.
-2. Après une mise à jour, la nouvelle quantité est affichée.
-3. Une quantité négative est refusée avec un message d'erreur.
+1. Le lauréat peut enregistrer le titre, le contenu et les tags de son article.
+2. Il ne peut pas modifier l'article d'un autre auteur.
+3. Un article reste soumis à la validation avant publication.
 
 ---
 
@@ -182,9 +182,9 @@ stock afin de suivre les produits disponibles.**
 
 | Acteur proposé | Besoin principal |
 |---|---|
-| **Gérant** | Organiser le menu et suivre les stocks |
-| **Personnel de salle** | Consulter le menu, enregistrer les commandes et choisir une table |
-| **Personnel de cuisine** | Consulter les commandes à préparer |
+| **Visiteur** | Découvrir, rechercher et lire les articles |
+| **Lauréat** | Publier son expérience et gérer son profil |
+| **Administrateur** | Modérer les contenus et gérer les utilisateurs |
 
 Les rôles exacts et les droits d'accès sont à confirmer avec le responsable du projet.
 
@@ -194,15 +194,15 @@ Les rôles exacts et les droits d'accès sont à confirmer avec le responsable d
 
 **Inclus dans la première version :**
 
-- Consulter les plats et leurs prix.
-- Enregistrer une commande et calculer son total.
-- Associer une commande à une table.
-- Consulter et mettre à jour les quantités en stock.
+- Lire un article complet.
+- Voir les derniers articles publiés.
+- Rechercher et filtrer les articles.
+- Rédiger un article et suivre sa validation.
 
 **À préciser avant le développement :**
 
-- Les règles exactes de disponibilité des tables.
-- Les produits utilisés et leur lien avec les plats.
+- Les filtres exacts disponibles pour chaque catégorie.
+- Les champs détaillés du profil des lauréats.
 - Les rôles et les autorisations de chaque utilisateur.
 
 ---
@@ -211,7 +211,7 @@ Les rôles exacts et les droits d'accès sont à confirmer avec le responsable d
 
 ## Conclusion
 
-- Le **POV** décrit le besoin du gérant et du personnel du restaurant.
-- Le **Product Goal** fixe le cap : organiser le menu, les commandes, les tables et les stocks.
+- Le **POV** décrit le besoin des visiteurs, lauréats et administrateurs.
+- Le **Product Goal** fixe le cap : publier, consulter, rechercher et modérer les articles.
 - Les **User Stories** décrivent les besoins avec des critères vérifiables.
-- Le **MVP** commence par les fonctions essentielles de ces quatre domaines.
+- Le **MVP** commence par les fonctions essentielles de lecture, recherche et publication.
