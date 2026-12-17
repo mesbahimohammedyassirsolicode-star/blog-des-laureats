@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "preline-documentation-guide": {
+      "commit": "0dfbc35c10360c2608fd134021bc1dbc18d8c8eb",
+      "computedHash": "fd519bec5a3bb864bfe104f0c25b1555d092bff28e53bb68f86d050d17a1d4fb",
+      "installMode": "copy",
+      "skillPath": "skills/get-documentation/skill.md",
+      "source": "htmlstreamofficial/preline",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
