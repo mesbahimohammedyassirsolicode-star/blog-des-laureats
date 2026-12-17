@@ -25,23 +25,16 @@ class CalculatorController
     {
         $validated = $request->validate([
             'first_number' => ['required', 'numeric'],
-            'operation' => ['required', 'in:add,multiply,subtract'],
             'second_number' => ['required', 'numeric'],
         ]);
 
         $firstNumber = (float) $validated['first_number'];
         $secondNumber = (float) $validated['second_number'];
-
-        $result = match ($validated['operation']) {
-            'add' => $calculator->add($firstNumber, $secondNumber),
-            'multiply' => $calculator->multiply($firstNumber, $secondNumber),
-            'subtract' => $calculator->subtract($firstNumber, $secondNumber),
-        };
+        $result = $calculator->add($firstNumber, $secondNumber);
 
         return view('calculator', [
             'firstNumber' => $firstNumber,
             'secondNumber' => $secondNumber,
-            'operation' => $validated['operation'],
             'result' => $result,
         ]);
     }

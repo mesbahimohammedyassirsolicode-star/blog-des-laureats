@@ -1,6 +1,6 @@
 # Calculator Lab
 
-A small Laravel 12 app for adding, multiplying, and subtracting two numbers. Requires PHP 8.2+ and Composer.
+A small Laravel 12 app for adding two numbers. Requires PHP 8.2+ and Composer.
 
 ## Run the app
 
@@ -13,7 +13,7 @@ php artisan key:generate    # only when setting up the app
 php artisan serve
 ```
 
-Open the URL shown by Artisan (usually `http://127.0.0.1:8000`), choose an operation, enter two numbers, and select **Calculate**.
+Open the URL shown by Artisan (usually `http://127.0.0.1:8000`), enter `x` and `y`, and select **Calculer la somme**.
 
 ## Sum two numbers with a URL
 
@@ -49,10 +49,10 @@ php artisan explain:assert-same
 
 ## See a test catch a bug
 
-In `app/Support/Calculator.php`, temporarily break multiplication by changing `*` to `+`:
+In `app/Support/Calculator.php`, temporarily break addition by changing `+` to `-`:
 
 ```php
-return $firstNumber + $secondNumber;
+return $firstNumber - $secondNumber;
 ```
 
 Run the calculator tests:
@@ -61,11 +61,11 @@ Run the calculator tests:
 php artisan test tests/Unit/CalculatorTest.php
 ```
 
-The multiplication test fails because `3 × 5` returns `8` instead of `15`. Fix the function by changing `+` back to `*`, then run the command again to see the test pass. This is a temporary exercise; restore the correct code when you are done.
+The addition test fails because `3 + 5` returns `-2` instead of `8`. Fix the function by changing `-` back to `+`, then run the command again to see the test pass.
 
 ## Code map
 
-- `app/Support/Calculator.php` — calculation methods
+- `app/Support/Calculator.php` — addition
 - `app/Http/Controllers/CalculatorController.php` — form handling
 - `resources/views/calculator.blade.php` — calculator page
 - `resources/views/sum.blade.php` — URL-based sum page
