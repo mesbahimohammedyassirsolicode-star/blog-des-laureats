@@ -1,8 +1,10 @@
 <?php
 
-use App\Http\Controllers\HelloWorldController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\calculcontrol;
 
-Route::get('/', [HelloWorldController::class, 'index']);
+Route::get('/calculator', [calculcontrol::class, 'index'])
+    ->name('calculator');
 
-Route::get('/hello', [HelloWorldController::class, 'index'])->name('hello');
+Route::post('/calculator', [calculcontrol::class, 'calculate'])
+    ->name('calculator.calculate');
