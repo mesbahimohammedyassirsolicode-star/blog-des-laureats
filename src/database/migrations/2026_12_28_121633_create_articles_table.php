@@ -6,25 +6,22 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Exécuter les migrations.
-     */
     public function up(): void
     {
         Schema::create('articles', function (Blueprint $table) {
             $table->id();
             $table->string('title');
             $table->string('slug')->unique();
-            $table->text('content');
-            $table->boolean('is_published')->default(false);
-            $table->timestamp('published_at')->nullable();
-            $table->timestamps(); // Génère created_at et updated_at
+            $table->text('excerpt');
+            $table->longText('content');
+            $table->string('author_name');
+            $table->unsignedSmallInteger('reading_time')->default(1);
+            $table->boolean('is_published')->default(true)->index();
+            $table->timestamp('published_at')->nullable()->index();
+            $table->timestamps();
         });
     }
 
-    /**
-     * Annuler les migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('articles');
