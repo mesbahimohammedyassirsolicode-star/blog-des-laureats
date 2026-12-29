@@ -63,4 +63,18 @@ class ArticleModelTest extends TestCase
 
         $this->assertSame(['article-publie'], $slugs);
     }
+
+    public function test_article_factory_creates_published_and_draft_articles(): void
+    {
+        $published = Article::factory()->create();
+        $draft = Article::factory()->draft()->create();
+
+        $this->assertSame(true, $published->is_published);
+        $this->assertNotNull($published->published_at);
+        $this->assertContains($published->slug, Article::published()->pluck('slug')->all());
+
+        $this->assertSame(false, $draft->is_published);
+        $this->assertNull($draft->published_at);
+        $this->assertNotContains($draft->slug, Article::published()->pluck('slug')->all());
+    }
 }
